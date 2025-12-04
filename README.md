@@ -12,10 +12,20 @@ A deep learning project for time-series forecasting using LSTM networks, featuri
 
 ## Dataset
 
-This project uses the **ETT (Electricity Transformer Temperature)** dataset, which contains:
+This project uses the **ETT (Electricity Transformer Temperature)** dataset from [ETDataset](https://github.com/zhouhaoyi/ETDataset).
+
+**Dataset Details:**
 - Hourly electricity transformer data
-- 7 features: HUFL, HULL, MUFL, MULL, LUFL, LULL, OT
+- 7 features: HUFL, HULL, MUFL, MULL, LUFL, LULL, OT (Oil Temperature)
 - Ideal for time-series forecasting research
+
+**Download:**
+```bash
+# Clone the dataset repository
+git clone https://github.com/zhouhaoyi/ETDataset.git
+```
+
+Then update the `DATASET_PATH` in `main.py` to point to your downloaded dataset location.
 
 ## Project Structure
 
@@ -113,4 +123,16 @@ MIT License
 
 ## Acknowledgments
 
-- ETT Dataset from the [Autoformer paper](https://github.com/thuml/Autoformer)
+This project uses the **ETT (Electricity Transformer Temperature)** dataset:
+- **Dataset Repository**: [ETDataset](https://github.com/zhouhaoyi/ETDataset) by [zhouhaoyi](https://github.com/zhouhaoyi)
+- **Paper**: Zhou, H., et al. "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting." AAAI 2021.
+
+If you use this dataset in your research, please cite the original work:
+```bibtex
+@inproceedings{zhou2021informer,
+  title={Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting},
+  author={Zhou, Haoyi and Zhang, Shanghang and Peng, Jieqi and Zhang, Shuai and Li, Jianxin and Xiong, Hui and Zhang, Wancai},
+  booktitle={AAAI},
+  year={2021}
+}
+```
